@@ -1,0 +1,6 @@
+{
+  "name": "MK POS",
+  "description": "Store POS Application in Myanmar Language (MK POS)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

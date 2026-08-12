@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="ပင်မ" />
+    <item
+        android:id="@+id/nav_sale"
+        android:icon="@drawable/ic_sale"
+        android:title="အရောင်း" />
+    <item
+        android:id="@+id/nav_products"
+        android:icon="@drawable/ic_product"
+        android:title="ကုန်ပစ္စည်း" />
+    <item
+        android:id="@+id/nav_customers"
+        android:icon="@drawable/ic_customer"
+        android:title="ဖောက်သည်" />
+    <item
+        android:id="@+id/nav_report"
+        android:icon="@drawable/ic_report"
+        android:title="စာရင်းချုပ်" />
+</menu>

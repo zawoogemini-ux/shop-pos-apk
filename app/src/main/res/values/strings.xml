@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">MK POS</string>
+
+    <!-- Product Inventory Myanmar Strings -->
+    <string name="product_list_title">ကုန်ပစ္စည်း စာရင်း</string>
+    <string name="add_product_button">+ ပစ္စည်းထည့်ရန်</string>
+    <string name="search_product_hint">🔍 ကုန်ပစ္စည်း အမည်၊ ဘားကုဒ်ဖြင့် ရှာရန်...</string>
+    <string name="add_product_dialog_title">ကုန်ပစ္စည်းသစ် ထည့်ရန်</string>
+    <string name="edit_product_dialog_title">ကုန်ပစ္စည်း ပြင်ဆင်ရန်</string>
+    <string name="product_name_hint">ပစ္စည်းအမည် (ဥပမာ- ရွှေဘိုပေါ်ဆန်း ၅ ပြည်)</string>
+    <string name="product_category_hint">အမျိုးအစား (ဥပမာ- ဆန်း/ဆီ၊ စားသောက်ကုန်)</string>
+    <string name="product_cost_price_hint">ရင်းဈေး (ဥပမာ- ၁၂၅၀၀ ကျပ်)</string>
+    <string name="product_selling_price_hint">ရောင်းဈေး (ဥပမာ- ၁၅၀၀၀ ကျပ်)</string>
+    <string name="product_stock_quantity_hint">လက်ကျန် အရေအတွက် (ဥပမာ- ၅၀)</string>
+    <string name="product_location_hint">စင်/နေရာ (ဥပမာ- စင်-A1)</string>
+    <string name="product_barcode_hint">ဘားကုဒ် / Barcode (ဥပမာ- 8850123...)</string>
+    <string name="product_min_stock_hint">အနည်းဆုံး သတိပေး ပမာဏ (ဥပမာ- ၅)</string>
+    <string name="btn_cancel">မလုပ်တော့ပါ</string>
+    <string name="btn_save">သိမ်းမည်</string>
+    <string name="btn_add_to_cart">+ ဝယ်မည်</string>
+    <string name="stock_label">လက်ကျန်:</string>
+    <string name="price_currency">ကျပ်</string>
+    <string name="low_stock_warning">လက်ကျန် နည်းနေသည်</string>
+    <!-- Sale Fragment Myanmar Strings -->
+    <string name="sale_counter_title">အရောင်းကောင်တာ</string>
+    <string name="select_product_button">+ ပစ္စည်းရွေးမည်</string>
+    <string name="default_customer">ဖောက်သည်: လက်လီ</string>
+    <string name="change_customer">ပြောင်းမည်</string>
+    <string name="total_amount_label">စုစုပေါင်းကျသင့်ငွေ:</string>
+    <string name="received_cash_hint">ဝယ်သူပေးငွေ (ဥပမာ- ၂၀၀၀၀ ကျပ်)</string>
+    <string name="credit_sale_checkbox">အကြွေးရောင်း</string>
+    <string name="btn_clear_cart">ရှင်းမည်</string>
+    <string name="btn_checkout">အကောင့်/မတ်လက် ရောင်းရန်</string>
+</resources>

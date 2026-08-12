@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:padding="16dp">
+
+    <!-- Header bar -->
+    <RelativeLayout
+        android:id="@+id/product_header_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/product_list_title"
+            android:textColor="@color/pos_green_dark"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_add_new_product"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="@string/add_product_button"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/pos_green_dark"
+            app:cornerRadius="8dp" />
+    </RelativeLayout>
+
+    <!-- Low Stock Notification Dashboard Banner -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card_low_stock_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/product_header_bar"
+        android:layout_marginTop="10dp"
+        app:cardBackgroundColor="@color/warning_bg"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="2dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:layout_toStartOf="@id/btn_toggle_low_stock_filter"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tv_low_stock_banner_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚠️ လက်ကျန်နည်းပါးသော ပစ္စည်းများ သတိပေးချက်"
+                    android:textColor="@color/warning_text"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tv_low_stock_banner_count"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="သတ်မှတ်ချက်အောက် ရောက်နေသော ပစ္စည်း 0 မျိုး ရှိပါသည်"
+                    android:textColor="@color/black"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_toggle_low_stock_filter"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:text="လက်ကျန်နည်း သာပြမည်"
+                android:textColor="@color/warning_text"
+                android:textSize="11sp"
+                app:cornerRadius="6dp"
+                app:strokeColor="@color/warning_text" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Search Input -->
+    <EditText
+        android:id="@+id/et_search_product"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/card_low_stock_banner"
+        android:layout_marginTop="10dp"
+        android:background="@color/white"
+        android:drawableStart="@drawable/ic_product"
+        android:drawablePadding="10dp"
+        android:hint="@string/search_product_hint"
+        android:padding="12dp"
+        android:textSize="14sp" />
+
+    <!-- Product RecyclerView -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_products"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/et_search_product"
+        android:layout_marginTop="12dp" />
+
+</RelativeLayout>

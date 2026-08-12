@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/tv_repay_customer_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="အကြွေးဆပ်ငွေ လက်ခံရန်"
+        android:textColor="@color/pos_green_dark"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_repay_current_debt"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="လက်ရှိ အကြွေးကျန်: 0 ကျပ်"
+        android:textColor="@color/red"
+        android:textSize="14sp" />
+
+    <EditText
+        android:id="@+id/et_repay_amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="@color/bg_light"
+        android:hint="ဆပ်မည့် ပမာဏ (ကျပ်)"
+        android:inputType="numberDecimal"
+        android:padding="12dp"
+        android:textSize="14sp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_cancel_repay"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="မလုပ်တော့ပါ"
+            android:textColor="@color/gray" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_confirm_repay"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="အတည်ပြုမည်"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/pos_green_primary" />
+    </LinearLayout>
+</LinearLayout>

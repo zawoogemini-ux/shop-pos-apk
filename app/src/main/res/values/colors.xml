@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pos_green_dark">#1B4D3E</color>
+    <color name="pos_green_primary">#2E7D32</color>
+    <color name="pos_green_container">#E8F5E9</color>
+    <color name="pos_green_light">#81C784</color>
+    <color name="bg_light">#F8FAF8</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#757575</color>
+    <color name="light_gray">#E0E0E0</color>
+    <color name="red">#E53935</color>
+    <color name="orange">#F57C00</color>
+    <color name="warning_bg">#FFF3E0</color>
+    <color name="warning_text">#E65100</color>
+    <color name="warning_border">#FFE0B2</color>
+    <color name="low_stock_red_bg">#FFEBEE</color>
+    <color name="low_stock_red_text">#C62828</color>
+</resources>

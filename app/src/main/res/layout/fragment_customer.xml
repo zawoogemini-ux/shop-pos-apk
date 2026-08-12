@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:padding="16dp">
+
+    <!-- Header bar -->
+    <RelativeLayout
+        android:id="@+id/customer_header_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ဖောက်သည်နှင့် အကြွေးစာရင်း"
+            android:textColor="@color/pos_green_dark"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_add_customer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:text="+ ဖောက်သည်ထည့်မည်"
+            android:textColor="@color/white"
+            app:backgroundTint="@color/pos_green_dark"
+            app:cornerRadius="8dp" />
+    </RelativeLayout>
+
+    <EditText
+        android:id="@+id/et_search_customer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/customer_header_bar"
+        android:layout_marginTop="12dp"
+        android:background="@color/white"
+        android:drawableStart="@drawable/ic_customer"
+        android:drawablePadding="10dp"
+        android:hint="🔍 ဖောက်သည် အမည် သို့မဟုတ် ဖုန်းနံပါတ်ဖြင့် ရှာရန်..."
+        android:padding="12dp"
+        android:textSize="14sp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_customers"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/et_search_customer"
+        android:layout_marginTop="12dp" />
+
+</RelativeLayout>
